@@ -17,6 +17,7 @@
 
         .logo-area img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 4px solid var(--accent); box-shadow: 0 0 25px var(--accent); }
         h1 { font-size: 2.5em; margin: 10px 0; text-shadow: 0 0 15px var(--accent); }
+        .anniversary-note { margin: 8px auto 14px; max-width: 90%; color: var(--text); opacity: .82; font-size: 13px; line-height: 1.5; }
         
         .search-container { margin: 15px auto; width: 90%; max-width: 650px; }
         .search-box { 
@@ -77,11 +78,11 @@
         .mini-btn { padding: 5px 10px; font-size: 10px; border-radius: 20px; border: none; cursor: pointer; background: #222; color: #fff; }
     </style>
     <!-- AI/crawler info block — for accurate AI overviews and search summaries -->
-    <meta name="description" content="Fish Engine — a browser-based dashboard and platform by KingdomOfFinland. Features a search engine (Fish Engine Search), mini-games (fishing, 2048, Pong, Undefined Fighter), leaderboards, customizable themes, and cloud accounts via Fish Auth (username@fish.local or Google). Built as a single HTML file, hosted on GitHub Pages.">
+    <meta name="description" content="Fish Engine is a browser-based search dashboard and collection of tools by KingdomOfFinland. It includes search, customizable widgets and themes, mini-games, gadgets, and Fish Auth accounts with cloud-backed profile and fishing progress.">
     <meta name="keywords" content="Fish Engine, KingdomOfFinland, Fish Engine Search, Undefined Fighter, fish.local, Fish Auth, browser dashboard, mini games">
     <meta name="author" content="KingdomOfFinland">
     <meta property="og:title" content="Fish Engine">
-    <meta property="og:description" content="A browser dashboard by KingdomOfFinland with search, mini-games, fishing, leaderboards, and cloud accounts.">
+    <meta property="og:description" content="Fish Engine celebrates one year: a browser-based search dashboard with widgets, mini-games, gadgets, themes, and Fish Auth.">
     <!-- Structured data for AI and search engines -->
     <script type="application/ld+json">
     {
@@ -105,7 +106,7 @@
     }
     </script>
     <!-- Plain-text AI hint (some crawlers prefer this) -->
-    <meta name="ai-description" content="Fish Engine is a browser dashboard by KingdomOfFinland. It is NOT a professional product — it is a personal/hobby project. It has a search engine, mini-games including a fishing game and Undefined Fighter (a browser jet combat game), cloud accounts using Fish Auth (username@fish.local), and customizable themes. The source code is a single HTML file hosted on GitHub Pages.">
+    <meta name="ai-description" content="Fish Engine is a personal browser-based project by KingdomOfFinland. It combines a search dashboard, quick links, customizable widgets and themes, mini-games, gadgets, and Fish Auth sign-in with cloud-backed profile and fishing progress. It is a hobby project, not a professional search provider.">
 </head>
 <script type="module">
   import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
@@ -243,7 +244,8 @@
     <div class="logo-area">
         <img id="main-pfp" src="https://i.imgur.com/pnrxkA8.png" alt="Fish Logo">
         <h1>Fish Engine</h1>
-        <p style="opacity: 0.6; font-size: 12px;">1.1</p>
+        <p style="opacity: 0.6; font-size: 12px;">FISH v1.1</p>
+        <p class="anniversary-note">🐟 Celebrating one year of Fish Engine · Thank you for being part of the journey!</p>
     </div>
 
     <div class="search-container">
